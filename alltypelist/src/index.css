@@ -1,0 +1,13 @@
+.card {
+  padding: 20px;
+  border: 2px solid;
+  border-radius: 10px;
+  width: 200px;
+}
+
+.cardContainer {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+
+}

@@ -1,0 +1,84 @@
+.navbar {
+  display: flex;
+  height: 90px;
+  justify-content: space-between;
+  align-items: center;
+  /* border: 2px solid; */
+}
+
+.nav-links a {
+  color: gray;
+  text-decoration: none;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.background-use {
+  height: 593px;
+  background: url("./images/home.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.background-use h1 {
+  color: white;
+  text-align: center;
+  padding-top: 220px;
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.download-app {
+  display: flex;
+  justify-content: space-around;
+  background: url(./images/imgi_15_ios-store.png);
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.setimage {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 50px;
+}
+
+#feature {
+  text-align: center;
+  font-size: 40px;
+  font-weight: bold;
+  margin-top: 50px;
+  color: gray;
+}
+
+.banner {
+  background-image: url(./images/banner.png);
+  height: 1500px;
+  display: flex;
+  /* flex-direction: column; */
+  align-items: center;
+  justify-content: center;
+  background-repeat: no-repeat;
+  margin-top: 100px;
+}
+
+.banner h1 {
+  /* text-align: center; */
+  color: white;
+  font-size: 60px;
+}
+
+.partian {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 50px;
+}
+
+.part {
+  width: 200px;
+}
+
+.contactus {
+  display: flex;
+}
+
